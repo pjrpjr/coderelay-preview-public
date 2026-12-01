@@ -1,0 +1,10 @@
+**
+!src/
+!src/coderelay/
+!src/coderelay/__init__.py
+!src/coderelay/models_catalog.py
+!src/coderelay/preview.py
+!src/coderelay/preview_assets/
+!src/coderelay/preview_assets/**
+!.dockerignore
+!Dockerfile
